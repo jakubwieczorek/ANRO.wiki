@@ -1,44 +1,44 @@
-anrobot_description
+# Lab2
 
-Pakiet ten zawiera w sobie model manipulatora zadany w pracy domowej.
-Uruchomienie
+Laboratorium numer 2 polegało na wykonaniu modelu manipulatora.
 
-Aby zobaczyć model statyczny dla przykładowych parametrów: theta1 = pi/3, theta2 = pi/8, d3 = 2, należy uruchomić komendę
+Uruchomienie modelu statycznego:
 
-    roslaunch anrobot_description staticdisplay.launch
+    <roslaunch anrobot_description staticdisplay.launch>
 
-a model, w którym możemy zmieniać parametry:
+Uruchomienie modelu dynamicznego:
 
-    roslaunch anrobot_description movabledisplay.launch
+    <roslaunch anrobot_description movabledisplay.launch>
 
-W pakiecie znajduje też się plik konwertujący zadane theta1, theta2 i d3 na parametry xyz i rpy. Aby go uruchomić, należy wpisać w katalogu workspace'a
+Do przekonwertowania parametrów theta na parametry xyz i rpy należy wykonać poniższe kroki:
+1. Przejść do katalogu workspace
+2. wpisać:
+<catkin_make
 
-    catkin_make
+    ./devel/lib/Lab2/dh_to_urdf>
 
-    ./devel/lib/anrobot_description/dh_to_urdf
-
-Pliki źródłowe
+#Pliki źródłowe
 src/dh_to_urdf.cpp
 
-Plik ten pobiera parametry manipulatora z linii komend, po czym przekształca je na użyteczne parametry i wypisuje je w terminalu. Zastosowano funkcje wzięte z biblioteki KDL.
+Plik przekształca paraemtry theta na xyz i rpy.
+
 urdf/static.urdf
+Plik zawiera model statyczny.
 
-Zawiera model statyczny zadanego manipulatora dla przykładowych parametrów: theta1 = pi/3, theta2 = pi/8, d3 = 2. Parametry xyz i rpy zostały otrzymane przy pomocy dh_to_urdf.cpp.
 urdf/movable.urdf
+Zawiera model dynamiczny manipulatora.
 
-Zawiera model tego manipulatora zmodyfikowany na tyle, aby było możliwe sterowanie złączami. Pierwsze z nich jest typu continuous, bez ograniczeń, drugie revolute, obracające się w pewnym zakresie, a trzecie prismatic: poruszające się wzdłuż jednej osi.
 launch/staticdisplay.launch
+Uruchamia robotic_state_publisher, z pliku static.urdf pobiera parametry i pokazuje model w rviz.
 
-Uruchamia robotic_state_publisher, pobierając parametry z pliku static.urdf i pokazuje model tego manipulatora w rviz.
 launch/movabledisplay.launch
+Uruchamia robotic_state_publisher oraz joint_state_publisher, z pliku movable.urdf pobiera parametry. Uruchamia rviz, przedstawiając model robota.
 
-Uruchamia robotic_state_publisher oraz joint_state_publisher, biorąc parametry z pliku movable.urdf. Uruchamia rviz, przedstawiając model robota, a także okno gui służące do zmiany położeń złącz.
-Komunikacja
+#Komunikacja
+Model ruchomy:
+
+W modelu ruchomym joint_state_publisher uaktualnia dane robot_state_publishera, przekazyje je do rviza.
 
 Model statyczny:
 
 W modelu statycznym robot_state_publisher podaje dane do rviza.
-
-Model ruchomy:
-
-W modelu ruchomym dodatkowo joint_state_publisher uaktualnia dane robot_state_publishera, który podaje je do rviza.
