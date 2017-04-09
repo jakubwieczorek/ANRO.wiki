@@ -4,18 +4,19 @@ Laboratorium numer 2 polegało na wykonaniu modelu manipulatora.
 
 Uruchomienie modelu statycznego:
 
-    <roslaunch anrobot_description staticdisplay.launch>
+    `roslaunch anrobot_description staticdisplay.launch`
 
 Uruchomienie modelu dynamicznego:
 
-    <roslaunch anrobot_description movabledisplay.launch>
+    `roslaunch anrobot_description movabledisplay.launch`
 
 Do przekonwertowania parametrów theta na parametry xyz i rpy należy wykonać poniższe kroki:
 1. Przejść do katalogu workspace
 2. wpisać:
-    <catkin_make>
 
-    <./devel/lib/Lab2/dh_to_urdf>
+    `catkin_make
+
+    ./devel/lib/Lab2/dh_to_urdf>`
 
 # Pliki źródłowe
 src/dh_to_urdf.cpp
