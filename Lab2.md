@@ -13,11 +13,11 @@ Uruchomienie modelu dynamicznego:
 Do przekonwertowania parametrów theta na parametry xyz i rpy należy wykonać poniższe kroki:
 1. Przejść do katalogu workspace
 2. wpisać:
-<catkin_make
+    <catkin_make>
 
-    ./devel/lib/Lab2/dh_to_urdf>
+    <./devel/lib/Lab2/dh_to_urdf>
 
-#Pliki źródłowe
+# Pliki źródłowe
 src/dh_to_urdf.cpp
 
 Plik przekształca paraemtry theta na xyz i rpy.
@@ -34,7 +34,7 @@ Uruchamia robotic_state_publisher, z pliku static.urdf pobiera parametry i pokaz
 launch/movabledisplay.launch
 Uruchamia robotic_state_publisher oraz joint_state_publisher, z pliku movable.urdf pobiera parametry. Uruchamia rviz, przedstawiając model robota.
 
-#Komunikacja
+# Komunikacja
 Model ruchomy:
 
 W modelu ruchomym joint_state_publisher uaktualnia dane robot_state_publishera, przekazyje je do rviza.
