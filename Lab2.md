@@ -37,10 +37,10 @@ Uruchamia robotic_state_publisher oraz joint_state_publisher, z pliku dynamic.ur
 
 # Komunikacja
 Model ruchomy:
-<img src="https://github.com/jakubwieczorek/ANRO/blob/master/Lab2/urdf/dynamic.jpg"></img>
+<img src="https://github.com/jakubwieczorek/ANRO/blob/master/Lab2/urdf/dynamic.pdf"></img>
 W modelu ruchomym joint_state_publisher uaktualnia dane robot_state_publishera, przekazyje je do rviza.
 
 Model statyczny:
-<img src="https://github.com/jakubwieczorek/ANRO/blob/master/Lab2/urdf/static.jpg"></img>
+<img src="https://github.com/jakubwieczorek/ANRO/blob/master/Lab2/urdf/static.pdf"></img>
 W modelu statycznym robot_state_publisher podaje dane do rviza.
 
