@@ -19,7 +19,7 @@ Do przekonwertowania parametrów theta na parametry xyz i rpy należy wykonać p
     ./devel/setup.bash>`
 
 # Pliki źródłowe
-src/changeDhToUrdf.cpp \n
+src/changeDhToUrdf.cpp 
 
 Plik przekształca paraemtry theta na xyz i rpy.
 
