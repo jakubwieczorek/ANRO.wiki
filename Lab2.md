@@ -4,11 +4,11 @@ Laboratorium numer 2 polegało na wykonaniu modelu manipulatora.
 
 Uruchomienie modelu statycznego:
 
-    `roslaunch anrobot_description staticdisplay.launch`
+    `roslaunch anrobot_description staticDisplay.launch`
 
 Uruchomienie modelu dynamicznego:
 
-    `roslaunch anrobot_description movabledisplay.launch`
+    `roslaunch anrobot_description movableDisplay.launch`
 
 Do przekonwertowania parametrów theta na parametry xyz i rpy należy wykonać poniższe kroki:
 1. Przejść do katalogu workspace
@@ -19,7 +19,7 @@ Do przekonwertowania parametrów theta na parametry xyz i rpy należy wykonać p
     ./devel/lib/Lab2/dh_to_urdf>`
 
 # Pliki źródłowe
-src/dh_to_urdf.cpp
+src/changeDhToUrdf.cpp
 
 Plik przekształca paraemtry theta na xyz i rpy.
 
