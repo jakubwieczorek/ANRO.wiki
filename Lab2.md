@@ -35,7 +35,7 @@ Uruchamia robotic_state_publisher, z pliku static.urdf pobiera parametry i pokaz
 launch/dynamic.launch
 Uruchamia robotic_state_publisher oraz joint_state_publisher, z pliku dynamic.urdf pobiera parametry. Uruchamia rviz, przedstawiając model robota.
 
-# Komunikacja
+# Modele
 Model ruchomy:
 <img src="https://github.com/jakubwieczorek/ANRO/blob/master/Lab2/urdf/dynamic.jpg"></img>
 W modelu ruchomym joint_state_publisher uaktualnia dane robot_state_publishera, przekazyje je do rviza.
@@ -44,3 +44,9 @@ Model statyczny:
 <img src="https://github.com/jakubwieczorek/ANRO/blob/master/Lab2/urdf/static.jpg"></img>
 W modelu statycznym robot_state_publisher podaje dane do rviza.
 
+# Komunikacja
+Model ruchomy:
+<img src="https://github.com/jakubwieczorek/ANRO/blob/master/Lab2/dynamic.jpg"></img>
+
+Model statyczny:
+<img src="https://github.com/jakubwieczorek/ANRO/blob/master/Lab2/static.jpg"></img>
