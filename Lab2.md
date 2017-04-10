@@ -43,5 +43,5 @@ W modelu ruchomym joint_state_publisher uaktualnia dane robot_state_publishera, 
 Model statyczny:
 
 W modelu statycznym robot_state_publisher podaje dane do rviza.
-![Dynamic](<https://zapodaj.net/a268de85399a5.jpg.html)
-[Static](<img src="https://zapodaj.net/a309c5c0059ad.jpg.html"></img>)
+<img src="https://github.com/jakubwieczorek/ANRO/blob/master/Lab2/urdf/static.jpg"></img>
+<img src="https://github.com/jakubwieczorek/ANRO/blob/master/Lab2/urdf/dynamic.jpg"></img>
