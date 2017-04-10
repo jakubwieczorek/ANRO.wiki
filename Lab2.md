@@ -48,5 +48,6 @@ W modelu statycznym robot_state_publisher podaje dane do rviza.
 Model ruchomy:
 <img src="https://github.com/jakubwieczorek/ANRO/blob/master/Lab2/dynamic.png"></img>
 
+
 Model statyczny:
 <img src="https://github.com/jakubwieczorek/ANRO/blob/master/Lab2/static.png"></img>
