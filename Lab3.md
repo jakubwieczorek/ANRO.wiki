@@ -1,6 +1,6 @@
 # Lab3
 Uruchomienie modelu:
-     <`source /catkin_ws/devel/setup.bash`>
+     `source /catkin_ws/devel/setup.bash`
      `roslaunch Lab3 dkin.launch`
 
 # Pliki źródłowe 
