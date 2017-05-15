@@ -7,11 +7,6 @@ Uruchomienie modelu:
 kdl_dkin.cpp
 nonkdl_dkin.cpp
 
-# Modele
+# Komunikacja:
 Model ruchomy:
-<img src="https://github.com/jakubwieczorek/ANRO/blob/master/Lab3/urdf/dynamic.jpg"></img>
-W modelu ruchomym joint_state_publisher uaktualnia dane robot_state_publishera, przekazyje je do rviza.
-
-# Komunikacja
-Model ruchomy:
-<img src="https://github.com/jakubwieczorek/ANRO/blob/master/Lab3/dynamic.png"></img>
+<img src="https://github.com/jakubwieczorek/ANRO/blob/master/Lab3/rosgraph.png"></img>
