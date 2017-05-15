@@ -1,5 +1,5 @@
 # Lab3
-Uruchomienie modelu:
+Uruchomienie zadania:
      `source /catkin_ws/devel/setup.bash`
      `roslaunch Lab3 dkin.launch`
 
@@ -8,5 +8,6 @@ kdl_dkin.cpp
 nonkdl_dkin.cpp
 
 # Komunikacja:
-Model ruchomy:
 <img src="https://github.com/jakubwieczorek/ANRO/blob/master/Lab3/rosgraph.png"></img>
+
+<img src="https://github.com/jakubwieczorek/ANRO/blob/master/Lab3/rosgraphdebug.png"></img>
