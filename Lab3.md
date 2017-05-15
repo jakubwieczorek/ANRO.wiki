@@ -1,7 +1,4 @@
-# Lab2
-
-Laboratorium numer 2 polegało na wykonaniu modelu manipulatora.
-
+# Lab3
 Uruchomienie modelu:
      `source /catkin_ws/devel/setup.bash`
      `roscore`
