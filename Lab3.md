@@ -1,6 +1,10 @@
 # Lab3
 Uruchomienie zadania:
+
+wpisać w lini komend:
+
      `source /catkin_ws/devel/setup.bash`
+
      `roslaunch Lab3 dkin.launch`
 
 # Pliki źródłowe 
