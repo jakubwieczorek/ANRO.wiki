@@ -5,11 +5,11 @@ wpisać w lini komend:
 
 ```bash 
 source /catkin_ws/devel/setup.bash
-roslaunch lab4 dkin.launch
+roslaunch lab4_2.launch.launch
 ```
 
 # Pliki źródłowe 
-kdl_dkin.cpp
+lab4_2.launch.cpp
 
 ```C++
 
