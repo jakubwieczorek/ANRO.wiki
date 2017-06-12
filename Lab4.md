@@ -12,33 +12,33 @@ roslaunch lab4_2.launch.launch
 
     src/jint.cpp
 
-Węzeł jint interpolujący trajektorię końcówki mnipulatora w przestrzeni konfiguracyjnej.
+Węzeł jint interpolujący trajektorię końcówki manipulatora.
 
     src/oint.cpp
 
-Węzeł oint interpolujący trajektorię układu niezwiązanego z robotem w przestrzeni konfiguracyjnej.
+Węzeł oint interpolujący trajektorię układu niezwiązanego z robotem.
 
     srv/jint_control_srv.srv
 
-Serwis używany przy zadawaniu celu węzłowi jint.
+Serwis używany do zadawaniu celu węzłowi jint.
 
     srv/oint_control_srv.srv
 
-Serwis używany przy zadawaniu celu węzłowi oint.
+Serwis używany do zadawaniu celu węzłowi oint.
 
     urdf.rviz
 
-Plik konfiguracyjny rviz (do wizualizacji)
+Plik konfiguracyjny rviz.
 
     urdf2.rviz
 
-Plik konfiguracyjny rviz (do wizualizacji drugiej części zadania)
+Plik konfiguracyjny rviz.
 
-    launch/zadanie4.launch
+    launch/lab4.launch
 
 Uruchamia wizualizację robota oraz węzeł jint.
 
-    launch/zadanie4_2.launch
+    launch/lab4_2.launch
 
 Uruchamia wizualizację układu niezwiązanego z robotem oraz węzeł oint.
 
