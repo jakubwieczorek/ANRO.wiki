@@ -16,6 +16,6 @@ kdl_dkin.cpp
 ```
 
 # Komunikacja:
-<img src="https://github.com/jakubwieczorek/ANRO/blob/master/Lab4/rosgraph.png"></img>
+<img src="https://github.com/jakubwieczorek/ANRO/blob/master/lab4/rosgraph.png"></img>
 
-<img src="https://github.com/jakubwieczorek/ANRO/blob/master/Lab3/rosgraph1.png"></img>
+<img src="https://github.com/jakubwieczorek/ANRO/blob/master/Lab4/rosgraph1.png"></img>
